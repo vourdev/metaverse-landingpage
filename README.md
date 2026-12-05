@@ -2,7 +2,7 @@
 
 Animated landing page for a metaverse product, built with Next.js 13, Tailwind CSS, and Framer Motion.
 
-**Live:** _deploying…_
+**Live:** https://metaverse-landingpage-theta.vercel.app
 
 ![Preview](public/cover.png)
 
