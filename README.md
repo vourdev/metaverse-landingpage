@@ -62,7 +62,6 @@ sections/     Page sections, in render order
 styles/       Global CSS and gradient utilities
 utils/        Framer Motion variants
 app/          Experimental app-dir copy, disabled in next.config.js
-starter_repo/ Original starter template, kept for reference
 ```
 
 ## Deployment
